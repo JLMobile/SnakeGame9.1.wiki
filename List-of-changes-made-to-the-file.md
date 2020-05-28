@@ -23,6 +23,10 @@
 
 11) Added Splash Screen before the main menu so that the game looks more appealing.
 
+12) Added "Extreme Mode" in the main menu for a more challenging game.
+
+13) The game goes back to the main menu after the game is over for a smoother experience.
+
 ## Changed
 1) Food disappearing rate has been slowed down.
 
@@ -47,3 +51,5 @@
 11) No other user input allowed other than the arrow keys
 
 12) Changed the boundaries of the game so that the Score will not be obstructed by snake, food or obstacle.
+
+13) Made the game more visually appealing for the players.
